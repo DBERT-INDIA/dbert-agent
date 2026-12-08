@@ -1,10 +1,10 @@
-[![DBERT Internship & Fellowship Program](https://img.shields.io/badge/DBERT-Internship%20%26%20Fellowship%20Program-1F3B2C?style=for-the-badge)](https://internship.dbert.online)
+[![DBERT Internship & Fellowship Program](https://img.shields.io/badge/DBERT-Internship%20%26%20Fellowship%20Program-1F3B2C?style=for-the-badge)](https://lms.dbert.in)
 
 # DBERT Agent
 
 **A local-first, privacy-first AI assistant that runs entirely on your laptop** — chat, voice, document RAG, web research, file tools, and task automation, all powered by a local model through [LM Studio](https://lmstudio.ai/) (with optional cloud fallback). No data leaves the machine unless you explicitly turn on a web-search tool call.
 
-This project was built end-to-end by a fellow of the **[DBERT Internship & Fellowship Program](https://internship.dbert.online)** — DBERT's paid, proof-of-work-based track that puts engineers on real, deployable systems instead of tutorials and sandbox exercises. It's shared here as a real example of what fellows ship.
+This project was built end-to-end by a fellow of the **[DBERT Internship & Fellowship Program](https://lms.dbert.in)** — DBERT's paid, proof-of-work-based track that puts engineers on real, deployable systems instead of tutorials and sandbox exercises. It's shared here as a real example of what fellows ship.
 
 ---
 
@@ -14,8 +14,8 @@ Most internships hand out certificates for watching videos. DBERT does the oppos
 
 This repository is one such output: a full local AI-agent stack (provider abstraction, RAG pipeline, voice I/O, web research, scheduling/automation, and a desktop UI) built by a fellow during the program.
 
-- **Apply for the Launchpad or Fellowship:** [internship.dbert.online](https://internship.dbert.online)
-- **See DBERT's own production AI product this pipeline informed:** [DBERT Chat](https://dbert.online/ai-solutions/products/dbert-chat)
+- **Apply for the Launchpad or Fellowship:** [lms.dbert.in](https://lms.dbert.in)
+- **See DBERT's own production AI product this pipeline informed:** [DBERT Chat](https://dbert.in/ai-solutions/products/dbert-chat)
 
 If you're evaluating whether this program produces real engineers, this codebase is the evidence — read the code, run it, judge it on its own merits.
 
@@ -109,6 +109,6 @@ MIT — see [LICENSE](LICENSE).
 
 ## Program links
 
-- Internship & Fellowship applications: **[internship.dbert.online](https://internship.dbert.online)**
-- DBERT Chat product page: **[dbert.online/ai-solutions/products/dbert-chat](https://dbert.online/ai-solutions/products/dbert-chat)**
-- Contact: contactus@dbert.online
+- Internship & Fellowship applications: **[lms.dbert.in](https://lms.dbert.in)**
+- DBERT Chat product page: **[dbert.in/ai-solutions/products/dbert-chat](https://dbert.in/ai-solutions/products/dbert-chat)**
+- Contact: contactus@dbert.in
