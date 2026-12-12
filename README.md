@@ -112,3 +112,27 @@ MIT — see [LICENSE](LICENSE).
 - Internship & Fellowship applications: **[lms.dbert.in](https://lms.dbert.in)**
 - DBERT Chat product page: **[dbert.in/ai-solutions/products/dbert-chat](https://dbert.in/ai-solutions/products/dbert-chat)**
 - Contact: contactus@dbert.in
+
+
+## RAG Retrieval Evaluation
+
+The project includes a reusable evaluation module for measuring
+the quality of ranked Retrieval-Augmented Generation (RAG) results.
+
+Supported metrics:
+- Precision@K
+- Recall@K
+- Reciprocal Rank (RR)
+- Mean Reciprocal Rank (MRR)
+
+### Running the tests
+
+From the `dbert-agent` application directory:
+
+```bash
+python -m pytest tests/test_rag_evaluation.py -v
+```
+
+The evaluation functions accept retrieved document IDs and
+ground-truth relevant document IDs. They can be used to evaluate
+retrieval rankings against labelled test queries.
